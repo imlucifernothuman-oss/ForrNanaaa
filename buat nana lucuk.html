@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Nana ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+boxcard-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+margin:0;
+
+background:linear-gradient(-45deg,#ffd6e7,#ffeef7,#ffe1ef,#fff7fb);
+
+background-size:400% 400%;
+
+animation:bgMove 12s ease infinite;
+
+overflow-x:hidden;
+overflow-y:auto;
+
+min-height:250vh;
+
+display:block;
+
+}
+
+.card{
+
+width:90%;
+
+max-width:700px;
+
+margin:40px auto 100px auto;
+
+background:rgba(255,255,255,.55);
+
+backdrop-filter:blur(10px);
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 0 20px rgba(255,105,180,.3);
+
+}
+
+h1{
+
+color:#ff3f8f;
+margin-bottom:15px;
+
+}
+
+#typing{
+
+font-size:20px;
+
+color:#ff2d75;
+
+line-height:1.8;
+
+min-height:220px;
+
+white-space:pre-wrap;
+
+}
+
+button{
+
+padding:14px 35px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff5d9e;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+margin-top:20px;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+.flower{
+
+position:fixed;
+
+top:-40px;
+
+pointer-events:none;
+
+z-index:-1;
+
+animation:fall linear forwards;
+
+}
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===== PART 2 ===== */
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+body{
+
+background:linear-gradient(-45deg,#ffd6e7,#ffeef7,#ffe1ef,#fff7fb);
+
+background-size:400% 400%;
+
+animation:bgMove 12s ease infinite;
+
+}
+
+.heart{
+
+position:fixed;
+
+pointer-events:none;
+
+animation:loveFly 1.5s linear forwards;
+
+z-index:999;
+
+}
+
+@keyframes loveFly{
+
+0%{
+
+transform:translateY(0) scale(1);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-150px) scale(2);
+
+opacity:0;
+
+}
+
+}
+
+.musicBtn{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+padding:12px 22px;
+
+border-radius:40px;
+
+font-size:15px;
+
+z-index:999;
+
+}
+
+/*======================
+PART 4
+======================*/
+
+#cat{
+
+position:fixed;
+
+bottom:10px;
+
+left:-120px;
+
+font-size:70px;
+
+transition:10s linear;
+
+z-index:999;
+
+}
+
+#loveCounter{
+
+position:fixed;
+
+top:15px;
+
+right:15px;
+
+background:rgba(255,255,255,.8);
+
+padding:10px 18px;
+
+border-radius:25px;
+
+color:#ff2d75;
+
+font-weight:bold;
+
+box-shadow:0 0 15px rgba(255,105,180,.3);
+
+z-index:999;
+
+}
+
+.balloon{
+
+position:fixed;
+
+bottom:-100px;
+
+pointer-events:none;
+
+animation:balloonUp linear forwards;
+
+}
+
+@keyframes balloonUp{
+
+0%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+#scrollText{
+
+text-align:center;
+
+margin-top:30px;
+
+font-size:20px;
+
+color:#ff3f8f;
+
+animation:blink 1s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:.4;
+
+}
+
+}
+
+/*=========================
+PART 5
+=========================*/
+
+#letter{
+
+display:none;
+
+margin-top:40px;
+
+padding:25px;
+
+border-radius:20px;
+
+background:white;
+
+box-shadow:0 0 25px rgba(255,105,180,.25);
+
+animation:popup .8s;
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:scale(.6);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+#letter h2{
+
+color:#ff2d75;
+
+margin-bottom:15px;
+
+}
+
+#letter p{
+
+line-height:1.9;
+
+color:#444;
+
+font-size:18px;
+
+}
+
+#photo{
+
+display:none;
+
+width:180px;
+
+height:180px;
+
+margin:25px auto;
+
+border-radius:50%;
+
+border:8px solid pink;
+
+object-fit:cover;
+
+box-shadow:0 0 30px pink;
+
+animation:photoFloat 3s infinite;
+
+}
+
+@keyframes photoFloat{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+#ending{
+
+display:none;
+
+margin-top:40px;
+
+font-size:30px;
+
+color:#ff2d75;
+
+font-weight:bold;
+
+animation:blinkText 1.5s infinite;
+
+}
+
+@keyframes blinkText{
+
+50%{
+
+opacity:.5;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div id="awal">
+
+<h1>🌸 Haiii Nanaaa 🌸</h1>
+
+<p>Adaa seseorangg yang ingin menyemangatiii Nanaaa 🤍</p>
+
+<button onclick="mulai()">
+Bukaaa Pesannyaa 💌
+</button>
+
+</div>
+
+<div id="isi" style="display:none;">
+
+<h1>💖 Untuk Nanaaa 💖</h1>
+
+<div id="typing"></div>
+
+</div>
+
+</div>
+
+<button class="musicBtn" id="musicBtn">
+🎵 Putar Musik
+</button>
+
+<audio id="bgm" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+const text=`
+
+Haiii Nanaaa... 🌸
+
+Semangaaattt yaaa hariii iniii...
+
+Jangaaann lupaaa makaaann...
+
+Jangaaann lupaaa minuuumm...
+
+Jangaaann lupaaa istirahaaattt...
+
+Kakaaa percayaaa...
+
+Nanaaa pastiii bisaaa melewatii semuanyaaa...
+
+Teteeppp semangaaattt yaaa...
+
+🤍🤍🤍
+
+`;
+
+let i=0;
+
+function mulai(){
+
+document.getElementById("awal").style.display="none";
+
+document.getElementById("isi").style.display="block";
+
+typing();
+
+}
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,25);
+
+}
+
+}
+
+function bunga(){
+
+const b=document.createElement("div");
+
+b.className="flower";
+
+const e=["🌸","🌺","🌷","💮"];
+
+b.innerHTML=e[Math.floor(Math.random()*e.length)];
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(b);
+
+setTimeout(()=>{
+
+b.remove();
+
+},8000);
+
+}
+
+setInterval(bunga,200);
+
+//=====================
+// PART 2
+//=====================
+
+window.addEventListener("DOMContentLoaded", () => {
+
+    const music = document.getElementById("musicBtn");
+    const bgm = document.getElementById("bgm");
+
+    music.addEventListener("click", async () => {
+        try{
+            await bgm.play();
+            music.innerHTML = "🎶 Musik Diputar";
+        }catch(e){
+            alert("Gagal memutar musik");
+            console.log(e);
+        }
+    });
+
+});
+
+document.addEventListener("click",function(e){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💖";
+
+heart.style.left=e.clientX+"px";
+
+heart.style.top=e.clientY+"px";
+
+heart.style.fontSize=(20+Math.random()*20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(function(){
+
+heart.remove();
+
+},1500);
+
+});
+
+//==========================
+// PART 3
+//==========================
+
+// Membuat tombol hadiah
+const giftBtn = document.createElement("button");
+giftBtn.innerHTML = "🎁 Buka Hadiah";
+giftBtn.id = "giftBtn";
+giftBtn.style.marginTop = "30px";
+giftBtn.style.display = "none";
+
+document.getElementById("isi").appendChild(document.createElement("br"));
+document.getElementById("isi").appendChild(giftBtn);
+
+// Setelah typing selesai
+const typingLama = typing;
+
+typing = function(){
+
+    if(i < text.length){
+
+        document.getElementById("typing").innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(typing,25);
+
+    }else{
+
+        giftBtn.style.display = "inline-block";
+
+    }
+
+}
+
+// Ketika tombol hadiah ditekan
+giftBtn.onclick = function(){
+
+    giftBtn.remove();
+
+    const box = document.createElement("div");
+
+    box.style.fontSize = "90px";
+    box.style.marginTop = "25px";
+    box.innerHTML = "🎁";
+
+    document.getElementById("isi").appendChild(box);
+
+    setTimeout(()=>{
+
+        box.innerHTML="💖";
+
+        confetti();
+
+        pelukVirtual();
+
+    },1500);
+
+}
+
+
+
+// Efek confetti
+function confetti(){
+
+    const emoji=["💖","🌸","✨","🎊","🎉","🤍"];
+
+    for(let i=0;i<180;i++){
+
+        const c=document.createElement("div");
+
+        c.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+        c.style.position="fixed";
+
+        c.style.left=Math.random()*100+"vw";
+
+        c.style.top="-30px";
+
+        c.style.fontSize=(15+Math.random()*20)+"px";
+
+        c.style.transition=(3+Math.random()*3)+"s linear";
+
+        c.style.pointerEvents="none";
+
+        document.body.appendChild(c);
+
+        setTimeout(()=>{
+
+            c.style.transform=
+            `translateY(${window.innerHeight+200}px)
+             rotate(${Math.random()*720}deg)`;
+
+            c.style.opacity="0";
+
+        },20);
+
+        setTimeout(()=>{
+
+            c.remove();
+
+        },6500);
+
+    }
+
+}
+
+
+
+// Pesan akhir
+function pelukVirtual(){
+
+    const akhir=document.createElement("div");
+
+    akhir.style.marginTop="30px";
+
+    akhir.style.fontSize="22px";
+
+    akhir.style.lineHeight="1.8";
+
+    akhir.style.color="#ff2d75";
+
+    akhir.innerHTML=`
+
+🤍🤍🤍
+
+<br><br>
+
+Peluk virtual terkirimmmmm 🤗💖
+
+<br><br>
+
+Semangaaattt terusss yaaa Nanaaa...
+
+<br>
+
+Kamuuu hebaaattt...
+
+<br>
+
+Kamuuu kuatt...
+
+<br>
+
+Kamuuu pastiii bisaaa...
+
+<br><br>
+
+🌸 Jangan pernah menyerahhh yaaa 🌸
+
+`;
+
+    document.getElementById("isi").appendChild(akhir);
+
+}
+
+//=====================
+// PART 4
+//=====================
+
+// Kucing jalan
+
+setTimeout(()=>{
+
+document.getElementById("cat").style.left="110%";
+
+},2500);
+
+
+
+// Counter pelukan
+
+let pelukan=0;
+
+setInterval(()=>{
+
+pelukan++;
+
+document.getElementById("count").innerHTML=pelukan;
+
+},1000);
+
+
+
+// Balon hati
+
+function balloon(){
+
+const b=document.createElement("div");
+
+b.className="balloon";
+
+b.innerHTML=Math.random()>0.5?"💖":"🎈";
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.fontSize=(20+Math.random()*25)+"px";
+
+b.style.animationDuration=(6+Math.random()*5)+"s";
+
+document.body.appendChild(b);
+
+setTimeout(()=>{
+
+b.remove();
+
+},11000);
+
+}
+
+setInterval(balloon,800);
+
+
+
+// Bintang ketika disentuh
+
+document.addEventListener("click",(e)=>{
+
+for(let i=0;i<8;i++){
+
+const s=document.createElement("div");
+
+s.innerHTML="✨";
+
+s.style.position="fixed";
+
+s.style.left=e.clientX+"px";
+
+s.style.top=e.clientY+"px";
+
+s.style.transition="1s";
+
+s.style.pointerEvents="none";
+
+document.body.appendChild(s);
+
+setTimeout(()=>{
+
+s.style.left=(e.clientX+(Math.random()*120-60))+"px";
+
+s.style.top=(e.clientY+(Math.random()*120-60))+"px";
+
+s.style.opacity="0";
+
+},30);
+
+setTimeout(()=>{
+
+s.remove();
+
+},1000);
+
+}
+
+});
+
+
+
+// Pesan selesai
+
+const selesai=document.createElement("div");
+
+selesai.id="scrollText";
+
+selesai.innerHTML="🌸 Scroll ke bawah ya Nanaaa 🌸";
+
+document.getElementById("isi").appendChild(selesai);
+
+//=========================
+// PART 5
+//=========================
+
+// Membuka surat otomatis
+
+setTimeout(()=>{
+
+document.getElementById("letter").style.display="block";
+
+},8000);
+
+
+
+// Menampilkan foto
+
+setTimeout(()=>{
+
+document.getElementById("photo").style.display="block";
+
+},11000);
+
+
+
+// Pesan akhir
+
+setTimeout(()=>{
+
+document.getElementById("ending").style.display="block";
+
+confetti();
+
+},15000);
+
+
+
+// Kupu-kupu
+
+function butterfly(){
+
+const b=document.createElement("div");
+
+b.innerHTML="🦋";
+
+b.style.position="fixed";
+
+b.style.left="-50px";
+
+b.style.top=Math.random()*70+"vh";
+
+b.style.fontSize="30px";
+
+b.style.transition="10s linear";
+
+document.body.appendChild(b);
+
+setTimeout(()=>{
+
+b.style.left="110vw";
+
+},100);
+
+setTimeout(()=>{
+
+b.remove();
+
+},10000);
+
+}
+
+setInterval(butterfly,5000);
+
+
+
+// Bintang malam
+
+function star(){
+
+const s=document.createElement("div");
+
+s.innerHTML="⭐";
+
+s.style.position="fixed";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.fontSize="12px";
+
+s.style.opacity=".8";
+
+document.body.appendChild(s);
+
+setTimeout(()=>{
+
+s.remove();
+
+},12000);
+
+}
+
+setInterval(star,500);
+
+
+
+// Replay
+
+const replay=document.createElement("button");
+
+replay.innerHTML="🔄 Baca Lagiii";
+
+replay.style.marginTop="40px";
+
+replay.onclick=function(){
+
+location.reload();
+
+};
+
+document.getElementById("isi").appendChild(replay);
+
+</script>
+<div id="loveCounter">
+❤️ Pelukan : <span id="count">0</span>
+</div>
+
+<div id="cat">
+🐱
+</div>
+
+<img src="nana.jpg" id="photo" alt="Foto Nana">
+
+<div id="letter">
+
+<h2>💌 Surat Untuk Nanaaa 💌</h2>
+
+<p>
+
+Haiii Nanaaa...
+
+Makasiiihhh yaaa karenaa sudaaahhh menjadiii bagiannn dariii hari-harii yangg indahhh...
+
+Teteeppp semangaaattt yaaa...
+
+Semogaaa semuaaa impiannn Nanaaa satuuu persatuuu terwujuddd...
+
+Jangaaann lupaaa tersenyummm...
+
+Karenaa senyummm Nanaaa ituuu indahhh sekaliii... 🌸🤍
+
+</p>
+
+</div>
+
+<div id="ending">
+
+🤍 Terima Kasih Sudah Hadir, Nanaaa 🤍
+
+</div>
+
+</body>
+</html>
